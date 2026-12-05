@@ -88,6 +88,10 @@ object frmTransMain: TfrmTransMain
         object tsMask: TTabSheet
           Caption = 'tsMask'
           TabVisible = False
+          ExplicitLeft = 0
+          ExplicitTop = 0
+          ExplicitWidth = 0
+          ExplicitHeight = 0
           DesignSize = (
             343
             116)
@@ -150,6 +154,10 @@ object frmTransMain: TfrmTransMain
           Caption = 'tsFiles'
           ImageIndex = 1
           TabVisible = False
+          ExplicitLeft = 0
+          ExplicitTop = 0
+          ExplicitWidth = 0
+          ExplicitHeight = 0
           object Label2: TLabel
             Left = 0
             Top = 10
@@ -329,6 +337,10 @@ object frmTransMain: TfrmTransMain
       OnChange = pcOptionsChange
       object tsLang: TTabSheet
         Caption = 'Languages'
+        ExplicitLeft = 0
+        ExplicitTop = 0
+        ExplicitWidth = 0
+        ExplicitHeight = 0
         object Label4: TLabel
           Left = 265
           Top = 97
@@ -571,6 +583,10 @@ object frmTransMain: TfrmTransMain
       object tsMerge: TTabSheet
         Caption = 'Merging'
         ImageIndex = 3
+        ExplicitLeft = 0
+        ExplicitTop = 0
+        ExplicitWidth = 0
+        ExplicitHeight = 0
         object cbMergeSimilar: TCheckBox
           Left = 15
           Top = 12
@@ -735,6 +751,10 @@ object frmTransMain: TfrmTransMain
       object pcExclude: TTabSheet
         Caption = 'Exclude conditions'
         ImageIndex = 4
+        ExplicitLeft = 0
+        ExplicitTop = 0
+        ExplicitWidth = 0
+        ExplicitHeight = 0
         DesignSize = (
           446
           188)

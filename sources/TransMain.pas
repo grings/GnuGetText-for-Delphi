@@ -1532,7 +1532,7 @@ var
   res : integer;
 begin
   RemoveBOM(PoFile);
-  res:=StartProgram(PrgPath+MsgFmt,PoFile+' -o '+NewExt(PoFile,MoExt),MergePath,ErrorOutput);
+  res:=StartProgram(PrgPath+MsgFmt,MakeQuotedStr(PoFile)+' -o '+NewExt(PoFile,MoExt),MergePath,ErrorOutput);
   if res=0 then meProgress.Lines.Add(Format(_('Compiled to MO file: %s'),[PoFile]))
   else begin
     if res>0 then ErrorDialog(Format(_('Compiling to MO file failed:'
@@ -1969,9 +1969,9 @@ begin
 procedure TfrmTransMain.btEditIgnoreClick(Sender: TObject);
 begin
   ShellExecute (0,'open',PChar(TextEditor),
-    PChar(NewExt(IncludeTrailingPathDelimiter(cbProjDir.Text)+'Ignore',PoExt)),nil,SW_SHOWNORMAL);
+    PChar(MakeQuotedStr(NewExt(IncludeTrailingPathDelimiter(cbProjDir.Text)+'Ignore',PoExt))),nil,SW_SHOWNORMAL);
   ShellExecute (0,'open',PChar(TextEditor),
-    PChar(NewExt(IncludeTrailingPathDelimiter(cbProjDir.Text)+GetTemplName,PoExt)),nil,SW_SHOWNORMAL);
+    PChar(MakeQuotedStr(NewExt(IncludeTrailingPathDelimiter(cbProjDir.Text)+GetTemplName,PoExt))),nil,SW_SHOWNORMAL);
   end;
 
 { ---------------------------------------------------------------- }
